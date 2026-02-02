@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Operasi UAS - Containerization</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            background: #0f172a; 
+            color: #f8fafc; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex; justify-content: center; align-items: center; height: 100vh;
+        }
+        .container {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 40px; border-radius: 20px;
+            width: 400px; text-align: center;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+        .icon { font-size: 50px; margin-bottom: 20px; }
+        h1 { font-size: 24px; margin-bottom: 10px; color: #38bdf8; }
+        p { color: #94a3b8; line-height: 1.6; margin-bottom: 20px; }
+        .badge {
+            display: inline-block; padding: 5px 15px; border-radius: 20px;
+            background: #0ea5e9; color: white; font-size: 12px; font-weight: bold;
+        }
+        #system-info { margin-top: 20px; font-family: monospace; color: #10b981; }
+        button {
+            margin-top: 20px; padding: 10px 20px; border: none; border-radius: 8px;
+            background: #334155; color: white; cursor: pointer; transition: 0.3s;
+        }
+        button:hover { background: #475569; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="icon">🐳</div>
+        <div class="badge">UAS SISTEM OPERASI</div>
+        <h1>Container Active</h1>
+        <p>Aplikasi web statis ini berhasil di-deploy menggunakan Nginx di dalam Docker Container.</p>
+        <hr style="border: 0.5px solid #334155;">
+        <div id="system-info">Mendeteksi sistem...</div>
+        <button onclick="showAlert()">Cek Koneksi</button>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
